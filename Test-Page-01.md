@@ -1,1 +1,1 @@
-Welcome to the poc-github-docs wiki!
+This is a page with some details about the issue [Test 01](https://github.com/snlucas/poc-github-docs/issues/1#issue-1722137011)
