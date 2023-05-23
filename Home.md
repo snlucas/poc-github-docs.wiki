@@ -1,10 +1,3 @@
 Welcome to the poc-github-docs wiki!
 
-__TOC__
-
-##### Table of Contents  
-[Headers](#headers)  
-
-# Tasks
-
-## [Feature 01]()
+_Perhaps we could use this section to explain labels, titles, best practices, etc.?_
